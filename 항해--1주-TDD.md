@@ -1,5 +1,3 @@
-# 항해+ 1주 TDD
-
 ### ℹ️ 과제 필수 사항
 
 - Nest.js 의 경우 Typescript , Spring 의 경우 Kotlin / Java 중 하나로 작성합니다.
